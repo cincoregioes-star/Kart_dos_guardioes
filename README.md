@@ -12,7 +12,7 @@ Baixe o arquivo `index.html` e abra no navegador.
 
 ## Modos
 
-Copa, corrida avulsa e contrarrelógio com fantasma; três dificuldades; pistas espelhadas; recordes salvos no aparelho. Chegar entre os 3 primeiros na Copa libera 3 pilotos novos.
+Copa (pode continuar depois), corrida avulsa, contrarrelógio com fantasma, eliminação, caça aos cajus e desafio do dia; medalhas por dificuldade; na pausa dá para recomeçar, mudar a câmera (tecla V), o tamanho dos botões e usar o modo canhoto; três dificuldades; pistas espelhadas; recordes salvos no aparelho. Chegar entre os 3 primeiros na Copa libera 3 pilotos novos.
 
 ## imagens-flow
 
